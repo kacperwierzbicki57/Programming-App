@@ -63,7 +63,7 @@ This environment encourages exploration, experimentation, and deeper understandi
 ## 📂 Getting Started
 
 1. Clone the repository     
-  - git clone https://github.com/your-username/self-learning-platform.git
+  - git clone https://github.com/kacperwierzbicki57/Programming-App.git
     
 2. Begin exploring modules and completing hands-on exercises
 
